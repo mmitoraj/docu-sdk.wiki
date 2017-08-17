@@ -1,6 +1,5 @@
----
-title: 'Overview'
----
+Overview
+
 YaaS uses the **Documentation SDK** to publish documentation in the <a href="https://devportal.yaas.io/" target="\_blank">Dev Portal</a> and the <a href="https://knowledge.yaas.io/" target="\_blank">Knowledge Hub</a>. Use the SDK to document your API.
 
 The Documentation SDK is a tool that allows you to create and deliver documentation content and release notes, without being dependent on a YaaS API. The documentation source files are stored directly in your application source code repository so you can work on documents and code in parallel, using the same tools and flows. The content development process is a part of the continuous delivery cycle of your software. Release your documentation, application, and release notes at the same time.
