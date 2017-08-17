@@ -1,7 +1,7 @@
 **Wiki**
 
-* [Home](https://github.com/mmitoraj/docu-sdk/wiki)
+** [Home](https://github.com/mmitoraj/docu-sdk/wiki)
 
-bbb
+* Basics
 
-ccc
+** [Content Storage](https://github.com/mmitoraj/docu-sdk/wiki/Content-Storage)
