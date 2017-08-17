@@ -1,6 +1,5 @@
 ---
-title: 'Content Storage'
-type: 'Basics'
+Content Storage
 ---
 
 The solution for writing documentation in YaaS is based on **Git**. Git is a Version Control System (VCS) that records changes to files over time, and you can revert to a particular version as needed. Thanks to Git's data flow, many people can work on the same project without interrupting each other.
