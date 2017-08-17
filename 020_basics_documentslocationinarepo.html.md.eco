@@ -1,5 +1,5 @@
 ---
-title: "Location of Documents in a Repository"
+title: 'Location of Documents in a Repository'
 type: 'Basics'
 ---
 
@@ -19,7 +19,7 @@ In a repository, the **docu** directory is the root directory for documentation.
 
 The following is a description of each folder.
 
-* The **files** folder contains the main documentation files. Since the files can either be HTML only, or a mixture of HTML and MD, most files have either an **.html** or **.html.md** extension. For example, **overview.html.md**. If needed, create an **img** and a **download** folder in the **files** folder. See the note following this list for file ordering information. 
+* The **files** folder contains the main documentation files. Since the files can either be HTML only, or a mixture of HTML and MD, most files have either an **.html** or **.html.md** extension. For example, **overview.html.md**. If needed, create an **img** and a **download** folder in the **files** folder. See the note following this list for file ordering information.
 * The **partials** folder contains files with reusable content. For more details, read the <a href="#ReuseContent">Reuse Content</a> section.
 * The **release_notes** folder contains the release notes for your project. If needed, create an **img** and a **download** folder in the **release_notes** folder.
 * The **internal** folder contains content that is available only for the internal audience, such as `devportal.yaas.io/internal`. Inside this folder, you can create the same **files**, **partials**, and **release_notes** folders described previously.
