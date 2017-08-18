@@ -1,5 +1,5 @@
 ---
-title: Bullets or Numbers
+Bullets or Numbers
 ---
 
 HTML and Markdown languages allow you to use unordered, or bulleted lists, and ordered, or numbered lists. You can even mix the two together.
