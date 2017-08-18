@@ -2,4 +2,4 @@
 Welcome
 ---
 
-This is a Wiki about writing documentation.
+This Wiki is about writing documentation.
