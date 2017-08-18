@@ -1,5 +1,5 @@
 ---
-title: Code Snippets
+Code Snippets
 ---
 To add a code snippet to the document, put it in a block between three back tick characters (<code>\`\`\`</code>) with information about the highlight type.
 
