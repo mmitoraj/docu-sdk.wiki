@@ -1,3 +1,7 @@
+---
+Basic Formatting
+---
+
 The following examples illustrate the basic text styles:
 
 <table>
